@@ -17,5 +17,14 @@
     "attentionChecksEnabled": true,
     "attentionRecallsPerGame": 2,
     "attentionTrialsBetweenNumbersMin": 2,
-    "attentionTrialsBetweenNumbersMax": 4
+    "attentionTrialsBetweenNumbersMax": 4,
+    "colorSurfaceDeep": "#0F172A",
+    "colorSurface": "#1E293B",
+    "colorSurfaceRaised": "#334155",
+    "colorMuted": "#94A3B8",
+    "colorOnSurface": "#F8FAFC",
+    "colorAccent": "#F472B6",
+    "colorAccentPressed": "#DB2777",
+    "colorDanger": "#F87171",
+    "colorSuccess": "#4ADE80"
 }
